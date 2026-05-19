@@ -111,7 +111,7 @@ function ManageJobs() {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:5000/jobs"
+        "https://locallink-byf2.onrender.com/jobs"
       );
 
       const data = await response.json();
@@ -140,7 +140,7 @@ function ManageJobs() {
     try {
 
       const response = await fetch(
-        `http://127.0.0.1:5000/delete-job/${id}`,
+        `https://locallink-byf2.onrender.com/delete-job/${id}`,
         {
           method: "DELETE"
         }

@@ -6,7 +6,7 @@ function ViewApplicants() {
 
   useEffect(() => {
 
-    fetch("http://127.0.0.1:5000/applications")
+    fetch("https://locallink-byf2.onrender.com/applications")
       .then((response) => response.json())
       .then((data) => {
 
@@ -85,7 +85,7 @@ function ViewApplicants() {
               </div>
 
               <a
-                href={`http://127.0.0.1:5000/uploads/${application.resume}`}
+                href={`https://locallink-byf2.onrender.com/uploads/${application.resume}`}
                 target="_blank"
                 rel="noreferrer"
                 className="bg-black text-white px-6 py-3 rounded-xl inline-block hover:bg-gray-800 transition duration-300"

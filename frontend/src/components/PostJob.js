@@ -173,7 +173,7 @@ function PostJob() {
     try {
 
       const response = await fetch(
-        "http://127.0.0.1:5000/post-job",
+        "https://locallink-byf2.onrender.com/post-job",
         {
 
           method: "POST",

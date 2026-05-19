@@ -6,7 +6,7 @@ function Jobs() {
 
   useEffect(() => {
 
-    fetch("http://127.0.0.1:5000/jobs")
+    fetch("https://locallink-byf2.onrender.com/jobs")
       .then((response) => response.json())
       .then((data) => {
         setJobs(data);
